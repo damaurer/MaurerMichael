@@ -103,15 +103,65 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 
 ---
 
-## 🔒 Streng geheim: Szenenwerk
+## 🖥️ Projekt Nr. 5: Bunker-Devs
+
+**[Bunker-Devs](https://github.com/damaurer/bunker-devs)** ist ein Echtzeitstrategiespiel, in dem sich die IT-Abteilung im Bunker verschanzt hat. Gekämpft wird mit Tastaturen, Mäusen, Disketten und sehr viel Kaffee. Das ganze Spiel steckt in **einer einzigen HTML-Datei** und ist ideal für die Wartezeit, während der Build läuft.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/damaurer/bunker-devs/main/screenshots/gefecht.png" alt="Bunker-Devs: Gefecht zwischen zwei Trupps auf einem Kaffeefeld" width="700">
+</p>
+
+- ☕ **Kaffee ist die Währung:** Praktikanten ernten die Bohnen, USV-Anlagen liefern den Strom
+- 👾 **Einheiten:** Junior-Devs werfen Mäuse, Scrum-Master heilen, Hacker übernehmen gegnerische Gebäude, die Drucker-Artillerie schießt aus der Ferne
+- 🗺️ **Bis zu 8 Spieler** gegen die KI, 4 Fraktionen, 6 Karten vom Kellergeschoss bis zur Tiefgarage
+- 🙈 **Chef-Taste (B):** blendet blitzschnell ein harmloses Ticketsystem ein
+
+▶️ **[Direkt im Browser spielen](https://damaurer.github.io/bunker-devs/)**
+
+`HTML` · `JavaScript` · `Canvas` · `null Abhängigkeiten`
+
+---
+
+## ☕ Projekt Nr. 6: Deprecated Farm
+
+**[Deprecated Farm](https://github.com/damaurer/Deprecated_Farm)** ist ein gemütlich-düsteres Farming-Spiel in Pixel-Art. Die Prämisse: Du warst Softwareentwickler, bis die KI deinen Job übernommen hat. Mit der Abfindung kaufst du ein verwildertes Grundstück im Nebelwald und baust Kaffee, Tee, Guarana und Mate an. Ja, ich sehe die Ironie, dass eine KI dieses README schreibt.
+
+<p align="center">
+  <img src="assets/deprecated-farm-titel.webp" alt="Deprecated Farm: Titelbildschirm „Vom Coder zum Kaffeebauer“" width="420">
+  &nbsp;
+  <img src="assets/deprecated-farm-huette.webp" alt="Deprecated Farm: die eigene Hütte am ersten Spieltag" width="420">
+</p>
+
+- 🌱 **Anbauen, verarbeiten, verkaufen:** in der alten Firmenwerkstatt und im eigenen **Café 404**
+- 🎣 **Angeln, Roden, Bauen** und ehemalige IT-Leute als Mitarbeiter einstellen
+- 🕵️ **Ein Mystery in sechs Kapiteln:** Die Firma OBELISK ist nie verschwunden, und warum brennt nachts Licht in den Büros?
+- 📦 **Eine einzige HTML-Datei:** Grafik per Canvas, Sound per Web Audio API, keine Bibliotheken, läuft offline
+
+`HTML` · `JavaScript` · `Canvas` · `Web Audio`
+
+---
+
+## 🔒 Die Privat-Abteilung
+
+Diese beiden Projekte sind privat. Hier gibt es nur einen Blick durchs Schlüsselloch, keine Links und keine Versprechen.
+
+### 🏋️‍♂️ Gymprint
+
+<p align="center">
+  <img src="assets/gymprint-screens.webp" alt="Gymprint: Dashboard, aktives Training mit Spracheingabe und KI-Trainer" width="700">
+</p>
+
+Der große Bruder von LOCALlift: eine Trainings-App, in der dein Plan zu den Geräten deines Gyms passt. Sätze schließt du mit einem Tippen ab oder sagst einfach „zweiundsechzig fünf, neun“ (Spracherkennung direkt auf dem Gerät). Ein **KI-Trainer** schlägt Planänderungen vor, begründet jede einzelne und übernimmt sie nur, wenn du zustimmst. Dazu gibt es einen **Kontrahenten-Modus**, in dem Freunde sehen, wann du eine Bestleistung knackst. Natürlich nur, wenn du das willst.
+
+`Spring Boot` · `Angular PWA` · `Keycloak` · `PostgreSQL` · `Spring AI` · `Whisper`
+
+### 🎬 Szenenwerk
 
 <p align="center">
   <img src="assets/szenenwerk-teaser.webp" alt="Unscharfer Ausschnitt aus dem Szenenwerk-Design" width="700">
 </p>
 
-Psst. Hier entsteht gerade ein **KI-gestütztes Animationsstudio**: Aus einer Geschichte macht eine Crew aus KI-Agents Drehbuch, Storyboard, Figuren, Clips, Ton und Musik bis zur fertigen Episode. Ich sitze nur noch im Regiestuhl und rufe „Cut!“.
-
-Mehr verrate ich nicht. Das Repo ist privat. Kein Release-Datum, kein Versprechen. Das Bild ist absichtlich unscharf, ihr kennt das ja aus Agentenfilmen. 🕵️
+Ein **KI-gestütztes Animationsstudio**: Aus einer Geschichte macht eine Crew aus KI-Agents Drehbuch, Storyboard, Figuren, Clips, Ton und Musik bis zur fertigen Episode. Ich sitze nur noch im Regiestuhl und rufe „Cut!“. Inzwischen gibt es 155 Design-Screens für Desktop, Tablet und Handy. Das Bild bleibt trotzdem absichtlich unscharf, ihr kennt das ja aus Agentenfilmen. 🕵️
 
 ---
 
@@ -134,6 +184,7 @@ Mehr verrate ich nicht. Das Repo ist privat. Kein Release-Datum, kein Verspreche
 ## 🎲 Zum Schluss
 
 - 🕹️ Lust auf eine Runde SouthBeat? Gegen Darth Tomater hast du sowieso keine Chance.
+- 🏰 Oder lieber [Bunker-Devs](https://damaurer.github.io/bunker-devs/)? Die Chef-Taste ist B. Nur so als Tipp.
 - 🐛 Bug gefunden? Issue auf! Ich freue mich (meistens).
 - ⭐ Ein Stern hier und da macht mich glücklicher als ein grüner CI-Build. Fast.
 
