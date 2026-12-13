@@ -17,7 +17,7 @@
 > **Lieblingssprache:** TypeScript, mit Affären zu Kotlin, Go und Java<br>
 > **Superkraft:** aus „Ach, das bau ich mal eben am Wochenende“ ein echtes Projekt machen<br>
 > **Schwäche:** „mal eben am Wochenende“ dauert selten nur ein Wochenende<br>
-> **Fun Fact:** In meinem Prügelspiel ist der Endboss eine Tomate. Mit Umhang.
+> **Fun Fact:** In meinem Prügelspiel ist der Endboss eine Tomate. Mit Umhang. In einem anderen Spiel ist die stärkste Waffe eine Tomatenbazooka. Ich habe keine Erklärung dafür.
 
 Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollegen) gebaut habe:
 
@@ -137,23 +137,77 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 - 🕵️ **Ein Mystery in sechs Kapiteln:** Die Firma OBELISK ist nie verschwunden, und warum brennt nachts Licht in den Büros?
 - 📦 **Eine einzige HTML-Datei:** Grafik per Canvas, Sound per Web Audio API, keine Bibliotheken, läuft offline
 
+▶️ **[Direkt im Browser spielen](https://damaurer.github.io/Deprecated_Farm/)**
+
 `HTML` · `JavaScript` · `Canvas` · `Web Audio`
 
 ---
 
-## 🔒 Die Privat-Abteilung
+## 🏋️‍♂️ Projekt Nr. 7: Gymprint
 
-Diese beiden Projekte sind privat. Hier gibt es nur einen Blick durchs Schlüsselloch, keine Links und keine Versprechen.
-
-### 🏋️‍♂️ Gymprint
+**[Gymprint](https://github.com/damaurer/Gymprint)** ist der große Bruder von LOCALlift: eine Trainings-App, in der dein Plan zu den Geräten passt, die in deinem Gym wirklich stehen. Und nicht zu denen, die laut Website „demnächst“ kommen.
 
 <p align="center">
   <img src="assets/gymprint-screens.webp" alt="Gymprint: Dashboard, aktives Training mit Spracheingabe und KI-Trainer" width="700">
 </p>
 
-Der große Bruder von LOCALlift: eine Trainings-App, in der dein Plan zu den Geräten deines Gyms passt. Sätze schließt du mit einem Tippen ab oder sagst einfach „zweiundsechzig fünf, neun“ (Spracherkennung direkt auf dem Gerät). Ein **KI-Trainer** schlägt Planänderungen vor, begründet jede einzelne und übernimmt sie nur, wenn du zustimmst. Dazu gibt es einen **Kontrahenten-Modus**, in dem Freunde sehen, wann du eine Bestleistung knackst. Natürlich nur, wenn du das willst.
+- 🎙️ **Training per Stimme:** einfach „zweiundsechzig fünf, neun“ sagen, Whisper läuft direkt auf dem Gerät
+- 🎬 **Jede Übung als Animation:** eigene 3D-Clips aus Blender, die arbeitenden Muskeln leuchten
+- ✨ **KI-Trainer:** schlägt Planänderungen vor, begründet jede einzelne und übernimmt sie nur, wenn du zustimmst
+- 📍 **Pläne, die zum Gym passen:** Geräte werden gemeinsam gepflegt, notfalls per Foto erkannt, und es gibt Ersatz, wenn die Beinpresse mal wieder belegt ist
+- 🤝 **Kontrahenten-Modus:** Freunde sehen, wann du eine Bestleistung knackst. Natürlich nur, wenn du das willst
+- 📴 **Offline zuerst:** alles außer dem KI-Trainer läuft ohne Netz, also auch im Keller-Gym ohne Empfang
 
 `Spring Boot` · `Angular PWA` · `Keycloak` · `PostgreSQL` · `Spring AI` · `Whisper`
+
+---
+
+## 💥 Projekt Nr. 8: Blame Game
+
+**[Blame Game](https://github.com/damaurer/Blame-Game)** ist ein rundenbasiertes Artillerie-Spiel für alle, die schon einmal in einem Postmortem saßen. Produktion ist down, niemand weiß, wer schuld ist, und die Teams klären das mit Gewalt im ganzen Firmengebäude. Wer überlebt, schreibt den Bericht und schiebt die Schuld offiziell den anderen zu. Also ganz normaler Arbeitsalltag.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/damaurer/Blame-Game/main/docs/screenshots/05-explosion-krater.png" alt="Blame Game: Git Push schlägt in der Kantine ein und reißt einen Krater ins Terrain" width="700">
+</p>
+
+- 🚀 **38 Waffen der IT-Edition:** Git Push, Fork Bomb, Flamewar, Rubber Duck und `rm -rf /`, bei dem ein Chor „sudo“ singt
+- 👔 **6 Teams:** Backend, Frontend, DevOps, QA, Management und KI-Agenten, die gelegentlich halluzinieren
+- 🗺️ **Zerstörbare Welten** aus Seeds, mit Themen wie Serverraum und Legacy-Codebase und Formen wie „Microservices“ (lauter Inseln, keine redet mit der anderen)
+- 🏁 **Viele Modi:** Schnelles Match für die Build-Pause, Hotseat, LAN-Kabel-Rennen, Body Count und 8 Missionen mit Shop
+- 📋 **Postmortem-Bericht** am Ende, mit Action Items, die garantiert nie umgesetzt werden
+- 🙈 **Boss-Taste (Esc):** zeigt sofort eine IDE mit laufendem Build-Log
+- 🌲 **Gleiches Universum** wie Bunker-Devs und Deprecated Farm. Augen auf nach einem gewissen Hofschild
+
+▶️ **[Direkt im Browser spielen](https://damaurer.github.io/Blame-Game/)**
+
+`HTML` · `JavaScript` · `Canvas` · `Web Audio` · `null Abhängigkeiten`
+
+---
+
+## 🐞 Projekt Nr. 9: Bugster
+
+**[Bugster](https://github.com/damaurer/Bugster)** ist ein Arena-Roguelite im Survivors-Stil. Freitag, 16:47 Uhr, Release ist heute, und im Code wimmelt es von Bugs. Und zwar ganz wörtlich. Ihr müsst 20 Sprints überleben, eure Tools feuern von selbst, ihr müsst nur ausweichen und Commits einsammeln.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/damaurer/Bugster/main/docs/screenshots/multiplayer.png" alt="Bugster: vier Spieler kämpfen in Sprint 12 gegen ein Bug-Gewimmel" width="700">
+</p>
+
+- 🎮 **Lokaler Multiplayer** für bis zu 4 Leute an einem Bildschirm, mit Tastatur, Gamepad oder Touch
+- 🧑‍💻 **43 Klassen** aus echten IT-Berufen, vom Praktikanten bis zum 10x-Engineer, freigeschaltet über Erfolge
+- 🔫 **121 Waffen**, drei gleiche verschmelzen zur nächsten Seltenheit. Die ultimative Waffe ist natürlich eine **Tomatenbazooka** 🍅
+- 🐛 **Bugs mit Charakter:** Off-by-One taucht immer ein Feld daneben auf, Heisenbug wird unsichtbar, sobald man hinschaut
+- 💀 **Drei Bosse:** Scope Creep, Production Incident und am Ende The Deadline
+- 🤖 **Balancing per Bot:** Ein absichtlich nicht perfekter Bot spielt ganze Runden und prüft, ob die Bosse lange genug durchhalten
+
+▶️ **[Direkt im Browser spielen](https://damaurer.github.io/Bugster/)**
+
+`HTML` · `JavaScript` · `Canvas` · `Gamepad API` · `Playwright`
+
+---
+
+## 🔒 Die Privat-Abteilung
+
+Dieses Projekt ist privat. Hier gibt es nur einen Blick durchs Schlüsselloch, keine Links und keine Versprechen.
 
 ### 🎬 Szenenwerk
 
@@ -185,6 +239,8 @@ Ein **KI-gestütztes Animationsstudio**: Aus einer Geschichte macht eine Crew au
 
 - 🕹️ Lust auf eine Runde SouthBeat? Gegen Darth Tomater hast du sowieso keine Chance.
 - 🏰 Oder lieber [Bunker-Devs](https://damaurer.github.io/bunker-devs/)? Die Chef-Taste ist B. Nur so als Tipp.
+- 🧯 Prod ist down? Klärt das in [Blame Game](https://damaurer.github.io/Blame-Game/), nicht im Daily.
+- 🍅 Oder holt euch in [Bugster](https://damaurer.github.io/Bugster/) die Tomatenbazooka. Darth Tomater wäre stolz.
 - 🐛 Bug gefunden? Issue auf! Ich freue mich (meistens).
 - ⭐ Ein Stern hier und da macht mich glücklicher als ein grüner CI-Build. Fast.
 
