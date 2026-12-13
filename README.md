@@ -64,10 +64,10 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 **[PocketDimension](https://github.com/damaurer/PocketDimension)** ist mein selbst gehostetes Kontrollzentrum für Gameserver. Statt mich nachts per SSH auf einen Server zu schleichen, weil jemand „nur kurz Minecraft“ spielen will, klickt man hier auf einen Knopf und bekommt einen eigenen Server als Docker-Container.
 
 <p align="center">
-  <img src="assets/pocketdimension-games.webp" alt="PocketDimension: Spielekatalog mit Core Keeper, Counter-Strike 2, Factorio, Minecraft, Palworld und Project Zomboid" width="700">
+  <img src="assets/pocketdimension-games.webp" alt="PocketDimension: Spielekatalog mit 7 Days to Die, ARK, Core Keeper, Counter-Strike 2, Enshrouded und Factorio" width="700">
 </p>
 
-- 🕹️ **Spielekatalog:** Minecraft, Valheim, Terraria, Factorio, Counter-Strike 2, Palworld, Satisfactory, Rust, Core Keeper, Project Zomboid und neu OpenRA
+- 🕹️ **Spielekatalog mit 20 Spielen:** Minecraft, Valheim, Terraria, Factorio, Counter-Strike 2, Palworld, Satisfactory, Rust, 7 Days to Die, ARK, Enshrouded, V Rising, OpenRA und mehr. Der Katalog aktualisiert sich einmal am Tag von selbst
 - 🧩 **Eigene Spiele:** Alles, was in Docker läuft, kommt per Vorlage dazu (Image, Ports, Datenordner, Variablen)
 - 📊 **Live-Status:** CPU, RAM, verbundene Spieler, Karte und Version jedes Servers
 - 🔀 **Port-Jonglage:** Der zweite Minecraft-Server bekommt automatisch andere Ports, damit sich niemand in die Quere kommt
@@ -85,10 +85,10 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 <p align="center">
   <img src="assets/vereint-start.webp" alt="Vereint: Startseite mit Guthaben und nächstem Termin" width="240">
   &nbsp;&nbsp;
-  <img src="assets/vereint-chat.webp" alt="Vereint: Gruppenchat mit Infotafel" width="240">
+  <img src="assets/vereint-chat.webp" alt="Vereint: Gruppenchat mit Infotafel und Fotos" width="240">
 </p>
 <p align="center">
-  <img src="assets/vereint-strichliste.webp" alt="Vereint: Thekenterminal mit digitaler Strichliste" width="700">
+  <img src="assets/vereint-strichliste.webp" alt="Vereint: Thekenterminal mit digitaler Strichliste nach Kategorien" width="700">
 </p>
 
 - 📅 **Treffen und Events** mit Zu- und Absagen
@@ -129,7 +129,7 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 <p align="center">
   <img src="assets/deprecated-farm-titel.webp" alt="Deprecated Farm: Titelbildschirm „Vom Coder zum Kaffeebauer“" width="420">
   &nbsp;
-  <img src="assets/deprecated-farm-huette.webp" alt="Deprecated Farm: die eigene Hütte am ersten Spieltag" width="420">
+  <img src="assets/deprecated-farm-farm.webp" alt="Deprecated Farm: die eigene Farm mit Kaffee- und Teefeldern" width="420">
 </p>
 
 - 🌱 **Anbauen, verarbeiten, verkaufen:** in der alten Firmenwerkstatt und im eigenen **Café 404**
@@ -148,7 +148,7 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 **[Gymprint](https://github.com/damaurer/Gymprint)** ist der große Bruder von LOCALlift: eine Trainings-App, in der dein Plan zu den Geräten passt, die in deinem Gym wirklich stehen. Und nicht zu denen, die laut Website „demnächst“ kommen.
 
 <p align="center">
-  <img src="assets/gymprint-screens.webp" alt="Gymprint: Dashboard, aktives Training mit Spracheingabe und KI-Trainer" width="700">
+  <img src="assets/gymprint-screens.webp" alt="Gymprint: Dashboard, aktives Training mit Übungsanimation und KI-Trainer" width="700">
 </p>
 
 - 🎙️ **Training per Stimme:** einfach „zweiundsechzig fünf, neun“ sagen, Whisper läuft direkt auf dem Gerät
