@@ -205,6 +205,27 @@ Genug von mir, hier sind die Projekte, an denen ich (gelegentlich mit KI-Kollege
 
 ---
 
+## 🤖 Projekt Nr. 10: AI-Wars
+
+**[AI-Wars](https://github.com/damaurer/AI-Wars)** ist ein Koop-Prügelspiel im Browser für 1 bis 4 Leute an einem Gerät. Die Firma will jeden Job durch eine KI ersetzen, und sechs Entwicklerinnen und Entwickler prügeln sich eine Woche lang um ihre Stellen zurück. Dass eine KI diesen Absatz geschrieben hat, ist natürlich reiner Zufall.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/damaurer/AI-Wars/main/docs/screenshots/story-kampf.png" alt="AI-Wars: Bruno, Fiona und Sina kämpfen im Großraumbüro gegen Support-Chatbots" width="700">
+</p>
+
+- 📅 **Story-Woche:** von Montag, 08:59 im Großraumbüro bis Freitag, 16:59 in der Vorstandsetage, wo **EDUALC** wartet, die KI, die alle anderen KIs trainiert hat
+- 🦸 **Sechs Helden** mit je fünf Spezialangriffen wie Hotfix-Feuerball, `z-index: 9999` oder `try { } catch`, dazu ein Verzweiflungsmodus unter 33 % Leben
+- 🤖 **Persönliche Erzfeinde:** Jeder Held trifft die KI, die genau seinen Job übernehmen soll, vom AutoCoder bis zum Auto-Pentester
+- 🔀 **Fusion:** Zwei angeschlagene Helden verschmelzen zu einer Figur, zum Beispiel Backend plus Frontend zu **Full-Stack**
+- 🎮 **Viele Modi:** Versus mit bis zu 8 Figuren, endlose Überstunden, ein Bewerbungsturnier und Replays, die jede Runde Bild für Bild nachspielen
+- 🙈 **Boss-Taste (B):** schaltet sofort stumm und zeigt ein Terminal mit einem git-Workflow
+
+▶️ **[Direkt im Browser spielen](https://damaurer.github.io/AI-Wars/)**
+
+`HTML` · `JavaScript` · `Canvas` · `Web Audio` · `Gamepad API`
+
+---
+
 ## 🔒 Die Privat-Abteilung
 
 Dieses Projekt ist privat. Hier gibt es nur einen Blick durchs Schlüsselloch, keine Links und keine Versprechen.
@@ -241,6 +262,7 @@ Ein **KI-gestütztes Animationsstudio**: Aus einer Geschichte macht eine Crew au
 - 🏰 Oder lieber [Bunker-Devs](https://damaurer.github.io/bunker-devs/)? Die Chef-Taste ist B. Nur so als Tipp.
 - 🧯 Prod ist down? Klärt das in [Blame Game](https://damaurer.github.io/Blame-Game/), nicht im Daily.
 - 🍅 Oder holt euch in [Bugster](https://damaurer.github.io/Bugster/) die Tomatenbazooka. Darth Tomater wäre stolz.
+- 🤖 Und wenn die KI euren Job will: In [AI-Wars](https://damaurer.github.io/AI-Wars/) dürft ihr zurückhauen.
 - 🐛 Bug gefunden? Issue auf! Ich freue mich (meistens).
 - ⭐ Ein Stern hier und da macht mich glücklicher als ein grüner CI-Build. Fast.
 
