@@ -1,0 +1,19 @@
+SPIELEBUNDLE von Michael Maurer
+===============================
+
+So geht's:
+  1. ZIP entpacken.
+  2. Start.html doppelklicken.
+  3. Spiel aussuchen. Fertig.
+
+Jedes Spiel steckt in einer einzigen HTML-Datei im Ordner "spiele".
+Kein Internet, keine Installation, keine Abhängigkeiten. Ein aktueller
+Browser (Chrome, Edge oder Firefox) reicht.
+
+Spielstände speichert der Browser selbst. Wer den Ordner verschiebt
+oder umbenennt, fängt deshalb unter Umständen von vorn an.
+
+Und falls der Chef reinkommt: Jedes Spiel hat eine Chef-Taste.
+Welche, steht auf der Startseite.
+
+Quellcode und Neuigkeiten: https://github.com/damaurer
