@@ -1,0 +1,6 @@
+# repo	datei im repo (- = mit build.sh des Repos bauen)	ziel	name	emoji	beschreibung	chef-taste
+bunker-devs	index.html	bunker-devs.html	Bunker-Devs	🖥️	Echtzeitstrategie im Bunker. Kaffee ist die Währung, Scrum-Master heilen, die Drucker-Artillerie schießt aus der Ferne.	B
+Deprecated_Farm	index.html	deprecated-farm.html	Deprecated Farm	☕	Die KI hat deinen Job übernommen, also baust du jetzt Kaffee an. Farming in Pixel-Art, mit Café 404 und einem Mystery.	B
+Blame-Game	blame-game.html	blame-game.html	Blame Game	🧯	Rundenbasierte Artillerie fürs Postmortem. Mit Fork Bomb, Rubber Duck und rm -rf /, bei dem ein Chor „sudo“ singt.	Esc
+Bugster	index.html	bugster.html	Bugster	🍅	Survivors-Roguelite für bis zu 4 Leute an einem Bildschirm. 43 Klassen, 121 Waffen und eine Tomatenbazooka.	B
+AI-Wars	-	ai-wars.html	AI-Wars	🤖	Koop-Prügelspiel, Menschen gegen Maschinen. Sechs Devs verteidigen ihre Jobs eine Woche lang gegen die KI.	B

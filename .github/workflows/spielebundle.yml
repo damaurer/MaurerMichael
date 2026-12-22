@@ -1,0 +1,41 @@
+name: Spielebundle
+
+# Baut alle Spiele aus spielebundle/spiele.tsv zu einer ZIP-Datei und legt sie
+# als Release "spielebundle" ab. Fester Download-Link:
+# https://github.com/damaurer/MaurerMichael/releases/download/spielebundle/spielebundle.zip
+
+on:
+  push:
+    branches: [main]
+    paths: ['spielebundle/**', '.github/workflows/spielebundle.yml']
+  schedule:
+    - cron: '17 4 * * 1'   # montags, damit neue Spielstände der Repos mitkommen
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: spielebundle
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bundle bauen
+        run: spielebundle/build.sh _bundle
+      - name: Release aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Alle Spiele zum Herunterladen, offline spielbar. ZIP entpacken, Start.html öffnen. Stand: $(date -u +%F)"
+          if gh release view spielebundle >/dev/null 2>&1; then
+            gh release edit spielebundle --title "🎮 Spielebundle" --notes "$notes"
+            gh release upload spielebundle _bundle/spielebundle.zip --clobber
+          else
+            gh release create spielebundle _bundle/spielebundle.zip --title "🎮 Spielebundle" --notes "$notes" --latest
+          fi
