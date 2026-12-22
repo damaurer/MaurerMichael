@@ -150,6 +150,11 @@ Nach Feierabend baue ich Browserspiele mit Entwickler-Humor. Alle stecken in **e
 
 `HTML` · `JavaScript` · `Canvas` · `Web Audio` · `null Abhängigkeiten`
 
+<p align="center">
+  <a href="https://github.com/damaurer/MaurerMichael/releases/download/spielebundle/spielebundle.zip"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Spielebundle-alle_Spiele_als_ZIP-f0a63a?style=for-the-badge" alt="Spielebundle herunterladen: alle Spiele als ZIP"></a><br>
+  <sub>Entpacken, <code>Start.html</code> öffnen, spielen. Auch im Zug, im Keller und während der Build läuft.</sub>
+</p>
+
 ---
 
 ## 🧰 Mein Werkzeugkasten
