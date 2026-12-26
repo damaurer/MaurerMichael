@@ -91,24 +91,6 @@ Das hier sind meine Anwendungen: echte Apps mit Backend, Login, Tests und allem,
 
 ---
 
-### 🏋️ LOCALlift
-
-**[LOCALlift](https://github.com/damaurer/localift)** ist der kleine Bruder von Gymprint: eine Trainings-App für alle, die lieber Gewichte heben als Datenschutzerklärungen lesen. Komplett offline, ohne Account, ohne Cloud. Deine Daten bleiben da, wo deine Hanteln auch sind: bei dir.
-
-- 📋 Trainingspläne erstellen, Sätze und Gewichte live erfassen
-- ⏱️ Automatischer Pausen-Timer, damit die Pause nicht zur Kaffeepause wird
-- 🔥 Streak-Zähler und Wochenübersicht für das gute Gewissen
-- 🧠 Ein KI-Assistent, der **direkt im Browser** läuft und beim Planen hilft, ganz ohne Server
-- 📱 Installierbar als Progressive Web App
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/damaurer/localift/main/public/pwa-screenshot-mobile.png" alt="LOCALlift: Dashboard mit Gesamtvolumen, Dauer, Sätzen und Workout-Start" width="300">
-</p>
-
-`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `PWA` · `wllama`
-
----
-
 ## 🎮 Die Spielecke
 
 Nach Feierabend baue ich Browserspiele mit Entwickler-Humor. Alle stecken in **einer einzigen HTML-Datei**, laufen offline und ohne Abhängigkeiten, und jedes hat eine **Chef-Taste**, die blitzschnell etwas Seriöses einblendet. Blame Game, Bunker-Devs und Deprecated Farm spielen übrigens im selben Universum. Wer genau hinschaut, findet ein gewisses Hofschild.
