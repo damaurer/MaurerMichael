@@ -91,6 +91,25 @@ Das hier sind meine Anwendungen: echte Apps mit Backend, Login, Tests und allem,
 
 ---
 
+### 🐹 Wühlmaus
+
+**[Wühlmaus](https://github.com/damaurer/Wuehlmaus)** ist der Dokumenten-Assistent fürs Heimnetz. Sie gräbt sich durch Briefe, Rechnungen, Scans und Handyfotos, damit man selbst nicht mehr im Aktenordner wühlen muss. Und sie verrät, in welchem Ordner im Regal das Papier liegt, das man gerade sucht.
+
+<p align="center">
+  <img src="assets/wuehlmaus-assistent.webp" alt="Wühlmaus: Der Assistent beantwortet eine Frage zur Kfz-Versicherung und nennt die beiden Dokumente als Quellen" width="700">
+</p>
+
+- 💬 **Fragen statt suchen:** „Bis wann kann ich kündigen?“ beantwortet sie aus den eigenen Dokumenten, mit Quellenangabe. Was nicht belegt ist, wird markiert
+- 🗂️ **Räumt selbst auf:** Neue Dokumente landen von allein im richtigen Ordner, sortiert nach Person, Kategorie und Jahr
+- 🔎 **Liest alles:** Texterkennung für Scans und schiefe Handyfotos, dazu Nummern, Beträge und Fristen, die im Überblick auftauchen, bevor sie ablaufen
+- 📦 **Papier wiederfinden:** Ablageorte mit QR-Etiketten, damit klar ist, in welcher Kiste der Mietvertrag von 2019 steckt
+- 📮 **Postfächer und Formulare:** holt Anhänge aus E-Mail-Postfächern und füllt Formulare mit Daten vor, die sie längst kennt
+- 🏠 **Bleibt zu Hause:** läuft auf dem eigenen Rechner oder NAS, mit eigenem Sprachmodell. Die Dokumente verlassen das Heimnetz nicht
+
+`Spring Boot` · `Angular` · `PostgreSQL` · `Tesseract` · `Ollama` · `Gemma` · `Docker`
+
+---
+
 ## 🎮 Die Spielecke
 
 Nach Feierabend baue ich Browserspiele mit Entwickler-Humor. Alle stecken in **einer einzigen HTML-Datei**, laufen offline und ohne Abhängigkeiten, und jedes hat eine **Chef-Taste**, die blitzschnell etwas Seriöses einblendet. Blame Game, Bunker-Devs und Deprecated Farm spielen übrigens im selben Universum. Wer genau hinschaut, findet ein gewisses Hofschild.
