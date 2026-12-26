@@ -144,7 +144,11 @@ Nach Feierabend baue ich Browserspiele mit Entwickler-Humor. Alle stecken in **e
   <b><a href="https://github.com/damaurer/AI-Wars">AI-Wars</a></b> · <a href="https://damaurer.github.io/AI-Wars/">▶️ spielen</a><br>
   <sub>Koop-Prügelspiel, Menschen gegen Maschinen. Sechs Devs verteidigen ihre Jobs eine Woche lang gegen die KI.</sub>
 </td>
-<td width="50%" valign="middle" align="center"><sub>Hier ist noch Platz.<br>Erfahrungsgemäß nicht mehr lange. 🙃</sub></td>
+<td width="50%" valign="top">
+  <a href="https://damaurer.github.io/Epochen_der_EDV/"><img src="https://raw.githubusercontent.com/damaurer/Epochen_der_EDV/main/screenshots/lager.jpg" alt="Epochen der EDV: eigene Abteilung in der Client-Server-Zeit" width="100%"></a><br>
+  <b><a href="https://github.com/damaurer/Epochen_der_EDV">Epochen der EDV</a></b> · <a href="https://damaurer.github.io/Epochen_der_EDV/">▶️ spielen</a><br>
+  <sub>Aufbau-Strategie von der Lochkarte in die Cloud. Vier Zeitalter, bis zu drei KI-Gegner, gewonnen wird per Übernahme oder ERP-Einführung.</sub>
+</td>
 </tr>
 </table>
 
