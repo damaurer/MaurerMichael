@@ -91,21 +91,22 @@ Das hier sind meine Anwendungen: echte Apps mit Backend, Login, Tests und allem,
 
 ---
 
-### 🏋️ LOCALlift
+### 🐹 Wühlmaus
 
-**[LOCALlift](https://github.com/damaurer/localift)** ist der kleine Bruder von Gymprint: eine Trainings-App für alle, die lieber Gewichte heben als Datenschutzerklärungen lesen. Komplett offline, ohne Account, ohne Cloud. Deine Daten bleiben da, wo deine Hanteln auch sind: bei dir.
-
-- 📋 Trainingspläne erstellen, Sätze und Gewichte live erfassen
-- ⏱️ Automatischer Pausen-Timer, damit die Pause nicht zur Kaffeepause wird
-- 🔥 Streak-Zähler und Wochenübersicht für das gute Gewissen
-- 🧠 Ein KI-Assistent, der **direkt im Browser** läuft und beim Planen hilft, ganz ohne Server
-- 📱 Installierbar als Progressive Web App
+**[Wühlmaus](https://github.com/damaurer/Wuehlmaus)** ist der Dokumenten-Assistent fürs Heimnetz. Sie gräbt sich durch Briefe, Rechnungen, Scans und Handyfotos, damit man selbst nicht mehr im Aktenordner wühlen muss. Und sie verrät, in welchem Ordner im Regal das Papier liegt, das man gerade sucht.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/damaurer/localift/main/public/pwa-screenshot-mobile.png" alt="LOCALlift: Dashboard mit Gesamtvolumen, Dauer, Sätzen und Workout-Start" width="300">
+  <img src="assets/wuehlmaus-assistent.webp" alt="Wühlmaus: Der Assistent beantwortet eine Frage zur Kfz-Versicherung und nennt die beiden Dokumente als Quellen" width="700">
 </p>
 
-`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `PWA` · `wllama`
+- 💬 **Fragen statt suchen:** „Bis wann kann ich kündigen?“ beantwortet sie aus den eigenen Dokumenten, mit Quellenangabe. Was nicht belegt ist, wird markiert
+- 🗂️ **Räumt selbst auf:** Neue Dokumente landen von allein im richtigen Ordner, sortiert nach Person, Kategorie und Jahr
+- 🔎 **Liest alles:** Texterkennung für Scans und schiefe Handyfotos, dazu Nummern, Beträge und Fristen, die im Überblick auftauchen, bevor sie ablaufen
+- 📦 **Papier wiederfinden:** Ablageorte mit QR-Etiketten, damit klar ist, in welcher Kiste der Mietvertrag von 2019 steckt
+- 📮 **Postfächer und Formulare:** holt Anhänge aus E-Mail-Postfächern und füllt Formulare mit Daten vor, die sie längst kennt
+- 🏠 **Bleibt zu Hause:** läuft auf dem eigenen Rechner oder NAS, mit eigenem Sprachmodell. Die Dokumente verlassen das Heimnetz nicht
+
+`Spring Boot` · `Angular` · `PostgreSQL` · `Tesseract` · `Ollama` · `Gemma` · `Docker`
 
 ---
 
