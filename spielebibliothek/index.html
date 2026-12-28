@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielebibliothek · Michael Maurer</title>
+<meta name="description" content="Browserspiele mit Entwickler-Humor. Jedes Spiel ist eine einzige HTML-Datei und startet direkt im Browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<style>
+:root{--bg:#0d1117;--fl:#161b22;--fl2:#1c2330;--rand:#30363d;--text:#e6edf3;--leise:#8b949e;--akzent:#f0a63a;--akzent-text:#1a1206;--schatten:0 10px 30px rgba(0,0,0,.45)}
+@media (prefers-color-scheme: light){:root{--bg:#f6f8fa;--fl:#fff;--fl2:#f0f3f6;--rand:#d0d7de;--text:#1f2328;--leise:#59636e;--akzent:#b35c00;--akzent-text:#fff;--schatten:0 10px 30px rgba(31,35,40,.15)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--akzent)}
+main{max-width:1120px;margin:0 auto;padding:48px 20px 64px}
+.zurueck{display:inline-block;margin-bottom:28px;font-size:.9rem;color:var(--leise);text-decoration:none}
+.zurueck:hover{color:var(--akzent)}
+header{margin-bottom:36px}
+.kicker{font:600 .8rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--akzent);margin:0 0 10px}
+h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--akzent)}
+header p{margin:0;color:var(--leise);max-width:62ch;font-size:1.05rem}
+.aktionen{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.knopf{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--rand);background:var(--fl);color:var(--text);font-family:inherit;font-size:.95rem;font-weight:600;line-height:1;text-decoration:none;cursor:pointer;transition:border-color .15s,transform .15s}
+.knopf:hover,.knopf:focus-visible{border-color:var(--akzent);outline:none;transform:translateY(-1px)}
+.knopf.haupt{background:var(--akzent);border-color:var(--akzent);color:var(--akzent-text)}
+.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.karte{position:relative;display:flex;flex-direction:column;background:var(--fl);border:1px solid var(--rand);border-radius:14px;overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}
+.karte:hover,.karte:focus-within{transform:translateY(-4px);border-color:var(--akzent);box-shadow:var(--schatten)}
+.karte.gewuerfelt{animation:wackeln .5s ease 2}
+@keyframes wackeln{0%,100%{transform:translateY(-4px) rotate(0)}25%{transform:translateY(-4px) rotate(-1.2deg)}75%{transform:translateY(-4px) rotate(1.2deg)}}
+.bild{display:block;aspect-ratio:16/10;background:var(--fl2);overflow:hidden}
+.bild img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.karte:hover .bild img{transform:scale(1.04)}
+.emoji{position:absolute;top:12px;left:12px;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--fl);border:1px solid var(--rand);font-size:1.5rem;line-height:1}
+.inhalt{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;flex:1}
+.karte h2{margin:0;font-size:1.3rem;letter-spacing:-.01em}
+.karte p{margin:0;color:var(--leise)}
+.meta{font-size:.85rem}
+kbd{font:600 .8rem ui-monospace,monospace;padding:1px 6px;border:1px solid var(--rand);border-bottom-width:2px;border-radius:4px;color:var(--text);background:var(--fl2)}
+.fuss{display:flex;gap:10px;margin-top:auto;padding-top:12px}
+.fuss .knopf{padding:9px 14px}
+.fuss .haupt{flex:1;justify-content:center}
+.bundle{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:40px;padding:22px 24px;border:1px dashed var(--rand);border-radius:14px;background:var(--fl)}
+.bundle h2{margin:0 0 4px;font-size:1.15rem}
+.bundle p{margin:0;color:var(--leise)}
+footer{margin-top:40px;color:var(--leise);font-size:.9rem;display:flex;flex-direction:column;gap:6px}
+/* Chef-Taste */
+#chef{position:fixed;inset:0;z-index:10;display:none;background:#fff;color:#222;font:13px/1.4 Calibri,Arial,sans-serif}
+#chef.an{display:block}
+body.chef-an{overflow:hidden}
+.xl-leiste{background:#217346;color:#fff;padding:8px 14px;font-size:14px;display:flex;justify-content:space-between}
+.xl-menue{background:#f3f3f3;border-bottom:1px solid #d4d4d4;padding:6px 14px;color:#444;display:flex;gap:18px}
+.xl-formel{border-bottom:1px solid #d4d4d4;padding:4px 14px;color:#444;font-family:Consolas,monospace}
+#chef table{border-collapse:collapse;margin:0;width:100%}
+#chef th,#chef td{border:1px solid #e1e1e1;padding:3px 8px;text-align:right;white-space:nowrap}
+#chef th{background:#f3f3f3;color:#666;font-weight:normal;text-align:center}
+#chef td:nth-child(2){text-align:left}
+#chef tr.summe td{font-weight:bold;border-top:2px solid #217346}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.karte,.knopf,.bild img{transition:none}.karte:hover,.karte:focus-within,.knopf:hover{transform:none}.karte:hover .bild img{transform:none}.karte.gewuerfelt{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<a class="zurueck" href="https://github.com/damaurer">← zurück zum GitHub-Profil</a>
+<header>
+  <p class="kicker">Nach Feierabend gebaut</p>
+  <h1>Spiele<span>bibliothek</span></h1>
+  <p>Browserspiele mit Entwickler-Humor. Jedes steckt in einer einzigen HTML-Datei, läuft ohne Installation direkt im Browser und hat eine Chef-Taste, die blitzschnell etwas Seriöses einblendet. Karte anklicken, und das Spiel startet sofort.</p>
+  <div class="aktionen">
+    <button class="knopf haupt" id="wuerfeln" type="button">🎲 Ich kann mich nicht entscheiden</button>
+    <a class="knopf" href="https://github.com/damaurer/MaurerMichael/releases/download/spielebundle/spielebundle.zip">⬇️ Alle Spiele als ZIP</a>
+  </div>
+</header>
+<div class="raster">
+<!--KARTEN-->
+</div>
+<section class="bundle">
+  <div>
+    <h2>⬇️ Lieber offline?</h2>
+    <p>Das Spielebundle enthält alle Spiele in einer ZIP. Entpacken, <code>Start.html</code> öffnen, spielen. Auch im Zug, im Keller und während der Build läuft.</p>
+  </div>
+  <a class="knopf haupt" href="https://github.com/damaurer/MaurerMichael/releases/download/spielebundle/spielebundle.zip">Spielebundle laden</a>
+</section>
+<footer>
+  <span>Blame Game, Bunker-Devs und Deprecated Farm spielen übrigens im selben Universum. Wer genau hinschaut, findet ein gewisses Hofschild.</span>
+  <span>Diese Seite hat natürlich auch eine Chef-Taste: <kbd>B</kbd>. Spielstände speichert dein Browser.</span>
+  <span>Zusammengebaut von einer KI, die dafür nicht mal einen Kaffee bekommen hat. Quellcode auf <a href="https://github.com/damaurer">github.com/damaurer</a>.</span>
+</footer>
+</main>
+<div id="chef" aria-hidden="true">
+  <div class="xl-leiste"><span>Budgetplanung_Q1_final_v7_WIRKLICH_final.xlsx</span><span>Gespeichert</span></div>
+  <div class="xl-menue"><span>Datei</span><span>Start</span><span>Einfügen</span><span>Formeln</span><span>Daten</span><span>Überprüfen</span></div>
+  <div class="xl-formel">fx =SUMME(C2:C9)</div>
+  <table>
+    <tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+    <tr><th>1</th><td>Kostenstelle</td><td>Plan</td><td>Ist</td><td>Abw.</td></tr>
+    <tr><th>2</th><td>Cloud-Infrastruktur</td><td>48.000 €</td><td>51.230 €</td><td>6,7 %</td></tr>
+    <tr><th>3</th><td>Lizenzen</td><td>22.500 €</td><td>22.480 €</td><td>-0,1 %</td></tr>
+    <tr><th>4</th><td>Schulungen</td><td>9.000 €</td><td>7.850 €</td><td>-12,8 %</td></tr>
+    <tr><th>5</th><td>Hardware</td><td>15.000 €</td><td>16.120 €</td><td>7,5 %</td></tr>
+    <tr><th>6</th><td>Kaffee</td><td>3.000 €</td><td>11.940 €</td><td>298,0 %</td></tr>
+    <tr><th>7</th><td>Beratung extern</td><td>12.000 €</td><td>12.000 €</td><td>0,0 %</td></tr>
+    <tr><th>8</th><td>Wartung</td><td>8.500 €</td><td>8.310 €</td><td>-2,2 %</td></tr>
+    <tr><th>9</th><td>Sonstiges</td><td>2.000 €</td><td>1.990 €</td><td>-0,5 %</td></tr>
+    <tr class="summe"><th>10</th><td>Summe</td><td>120.000 €</td><td>131.920 €</td><td>9,9 %</td></tr>
+  </table>
+</div>
+<script>
+(function(){
+  var karten=[].slice.call(document.querySelectorAll('.karte'));
+  document.getElementById('wuerfeln').addEventListener('click',function(){
+    if(!karten.length)return;
+    var k=karten[Math.floor(Math.random()*karten.length)];
+    karten.forEach(function(x){x.classList.remove('gewuerfelt')});
+    void k.offsetWidth;
+    k.classList.add('gewuerfelt');
+    k.scrollIntoView({block:'center'});
+    k.querySelector('.haupt').focus({preventScroll:true});
+  });
+  var chef=document.getElementById('chef'),titel=document.title;
+  function umschalten(an){
+    chef.classList.toggle('an',an);
+    document.body.classList.toggle('chef-an',an);
+    document.title=an?'Budgetplanung_Q1_final_v7_WIRKLICH_final.xlsx':titel;
+  }
+  document.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
+    if(e.key==='b'||e.key==='B')umschalten(!chef.classList.contains('an'));
+    else if(e.key==='Escape'&&chef.classList.contains('an'))umschalten(false);
+  });
+})();
+</script>
+</body>
+</html>

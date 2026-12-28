@@ -155,8 +155,9 @@ Nach Feierabend baue ich Browserspiele mit Entwickler-Humor. Alle stecken in **e
 `HTML` · `JavaScript` · `Canvas` · `Web Audio` · `null Abhängigkeiten`
 
 <p align="center">
+  <a href="https://damaurer.github.io/MaurerMichael/"><img src="https://img.shields.io/badge/%F0%9F%95%B9%EF%B8%8F_Spielebibliothek-alle_Spiele_im_Browser-f0a63a?style=for-the-badge" alt="Spielebibliothek: alle Spiele direkt im Browser"></a>
   <a href="https://github.com/damaurer/MaurerMichael/releases/download/spielebundle/spielebundle.zip"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Spielebundle-alle_Spiele_als_ZIP-f0a63a?style=for-the-badge" alt="Spielebundle herunterladen: alle Spiele als ZIP"></a><br>
-  <sub>Entpacken, <code>Start.html</code> öffnen, spielen. Auch im Zug, im Keller und während der Build läuft.</sub>
+  <sub>Online in der Spielebibliothek, oder als ZIP: entpacken, <code>Start.html</code> öffnen, spielen. Auch im Zug, im Keller und während der Build läuft.</sub>
 </p>
 
 ---

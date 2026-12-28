@@ -12,7 +12,7 @@ rm -rf "$WORK" "$DIST" "$OUT/spielebundle.zip"
 mkdir -p "$WORK" "$DIST/spiele"
 
 KARTEN=""
-grep -v '^#' "$HERE/spiele.tsv" | while IFS="$(printf '\t')" read -r repo datei ziel name emoji text taste; do
+grep -v '^#' "$HERE/spiele.tsv" | while IFS="$(printf '\t')" read -r repo datei ziel name emoji text taste _bild _bildtext; do
   [ -n "$repo" ] || continue
   echo "→ $name"
   GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 "https://github.com/damaurer/$repo" "$WORK/$repo"
